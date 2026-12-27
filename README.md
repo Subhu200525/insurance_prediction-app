@@ -90,7 +90,7 @@ Follow these steps to run the project on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Subhu200525/insurance_prediction-app
 ```
 
 ### 2. Navigate to the Project Folder
